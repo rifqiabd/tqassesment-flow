@@ -1,6 +1,6 @@
 # tqassesment-flow — Riset & Diskusi Flow Baru TQAssesment
 
-Repo riset tertulis (bukan aplikasi) untuk pemilik TQAssesment — aplikasi kuis/asesmen sekolah yang berjalan di `~/workspace/geminideployer` (branch `staging`, produksi asesmen.thibbilqulub.my.id).
+**TQAssesment — dari SMK Thibbil Qulub Assimbani.** Repo riset tertulis (bukan aplikasi) untuk pemilik TQAssesment — aplikasi kuis/asesmen sekolah yang dibuat & dipakai nyata di SMK Thibbil Qulub Assimbani (kode di `~/workspace/geminideployer`, branch `staging`, produksi asesmen.thibbilqulub.my.id). Repo ini nantinya dipublikasikan atas nama GitHub **rifqiabd** sebagai bagian dari pemasaran publik ke sekolah/madrasah lain — pastikan tetap bebas rahasia (tidak ada kredensial/data siswa).
 
 ## Isi
 
@@ -15,11 +15,11 @@ Repo riset tertulis (bukan aplikasi) untuk pemilik TQAssesment — aplikasi kuis
 
 ## Rekomendasi satu kalimat
 
-Pertahankan mesin yang sudah ada, tambahkan **draf+pratinjau, bank soal, AI dalam produk, multi-guru**, lalu satukan mode latihan dan mode ujian di satu editor (roster+token opsional), dan baru kemasan bisnis "Sekolah Aktif/Tahunan" setelah retensi guru terbukti.
+Pertahankan mesin yang sudah ada, tambahkan **draf+pratinjau, bank soal, AI dalam produk, multi-guru**, lalu satukan mode latihan dan mode ujian di satu editor (roster+token opsional), dan baru kemasan bisnis "Sekolah Aktif/Tahunan" setelah retensi guru terbukti — dipasarkan dengan keunggulan merek: **dibuat & dipakai nyata di SMK Thibbil Qulub Assimbani**.
 
 ## Catatan pembacaan
 
 - Angka harga dan data pembanding bertanda 🔎 **perlu verifikasi** sebelum dipakai untuk keputusan; riset ini memakai pengetahuan umum, bukan survei lapangan.
-- Repo ini tidak mengubah kode geminideployer dan tidak dipush ke GitHub — pemilik yang memutuskan langkah berikutnya.
+- Repo ini tidak mengubah kode geminideployer. Commit hanya lokal di repo ini — **push ke GitHub dilakukan oleh driver/pemilik** setelah cek ulang bebas rahasia.
 
 Dibuat: Desember 2026.
