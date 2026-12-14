@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TQAssesment — Bacaan Ringkas: Flow Sekarang, Usulan Baru, dan Bisnisnya</title>
+<style>
+  :root{--bg:#f6f7fb;--card:#ffffff;--ink:#1d2330;--muted:#5c6577;--brand:#0f6b5c;--brand2:#0e7a68;--soft:#e6f2ef;--warn:#b45309;--warnbg:#fef3e2;--line:#e5e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+  .wrap{max-width:720px;margin:0 auto;padding:16px}
+  header.hero{background:linear-gradient(135deg,#0f6b5c,#0b4f45);color:#fff;border-radius:16px;padding:28px 20px;margin:12px 0 20px}
+  header.hero h1{margin:0 0 6px;font-size:24px;line-height:1.3}
+  header.hero p{margin:0;opacity:.92;font-size:14.5px}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 16px}
+  h2{font-size:19px;margin:0 0 10px;color:var(--brand)}
+  h3{font-size:16px;margin:18px 0 6px}
+  p,li{font-size:15px}
+  ul,ol{padding-left:20px;margin:8px 0}
+  li{margin:6px 0}
+  .muted{color:var(--muted)}
+  .callout{background:var(--soft);border-left:4px solid var(--brand);border-radius:8px;padding:12px 14px;margin:12px 0;font-size:15px}
+  .callout.warn{background:var(--warnbg);border-color:var(--warn)}
+  .tag{display:inline-block;background:var(--soft);color:var(--brand);border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:600;margin-right:6px}
+  .flow{background:#0e1726;color:#d7e3f4;border-radius:10px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.7;overflow-x:auto;white-space:pre;margin:10px 0}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f0f3f8}
+  .rec{background:linear-gradient(135deg,#e6f2ef,#f2fbf8);border:2px solid var(--brand);border-radius:14px;padding:20px;margin:16px 0}
+  .rec h2{color:var(--brand2)}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 0 28px}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fbfcfe}
+  summary{cursor:pointer;font-weight:600;font-size:15px}
+  @media(max-width:480px){body{font-size:15px}.flow{font-size:11.5px}header.hero{padding:22px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>TQAssesment: ke mana setelah ini?</h1>
+  <p>Bacaan ringkas untuk pemilik — hasil riset flow, pembanding, usulan baru, dan jalur bisnisnya. Desember 2026.</p>
+</header>
+
+<section class="card">
+  <h2>1 · Ringkasan eksekutif</h2>
+  <p>TQAssesment hari ini sudah <strong>lebih dalam dari kelihatannya</strong>: penilaian dihitung di server, editor 11 tipe soal, analisis butir (kesukaran, daya beda, pengecoh), koreksi esai, gambar slot ber-AI, mode ujian bertoken dengan kartu hasil (receipt), dan server MCP. Biaya operasinya sangat kecil.</p>
+  <p>Masalahnya bukan fitur, tapi <strong>alur dan kemasan</strong>:</p>
+  <ul>
+    <li>Membuat soal masih lewat <em>Gem di luar produk</em> + salin-tempel JSON — rawan salah, tidak ada draf, tidak ada pratinjau sebelum tayang.</li>
+    <li>Sebar lewat WhatsApp manual; siswa mengetik identitas bebas — nama fiktif dan kecurangan mudah di mode biasa.</li>
+    <li>Satu password dibagi semua guru — tidak ada kepemilikan per guru.</li>
+    <li>Belum ada bank soal dan jadwal — alasan guru untuk kembali tiap minggu belum lengkap.</li>
+  </ul>
+  <div class="callout"><strong>Rekomendasi:</strong> jangan ganti produk — <em>rapikan alurnya</em>. Tambahkan draf+pratinjau, bank soal, AI di dalam produk, dan multi-guru; lalu satukan "latihan" dan "ujian" di satu editor. Uang diambil dari paket sekolah, bukan dari guru.</div>
+</section>
+
+<section class="card">
+  <h2>2 · Flow sekarang vs usulan baru</h2>
+  <h3>Flow sekarang</h3>
+  <div class="flow">Gem Gemini → salin JSON → tempel ke dashboard → publish
+        → salin pesan WA → siswa buka link (tanpa login)
+        → ketik nama bebas → kerjakan → skor server
+        → esai dinilai manual → rekap & analisis butir (CSV)</div>
+  <p class="muted">Gesek terbesar: Gem di luar produk, tempel JSON tanpa draf/pratinjau, distribusi WA manual, identitas bebas.</p>
+  <h3>Usulan baru (Opsi B — dua mode, satu editor)</h3>
+  <div class="flow">① BUAT:  AI dalam produk  / bank soal  / tempel JSON (jalur lama)
+② REVIEW: draf → pratinjau → checklist (kunci? gambar? waktu?) → publish
+③ SEBAR:  LATIHAN → link + WA siap-salin (seperti sekarang)
+          UJIAN   → kelas (roster) + jadwal + token masuk
+④ KERJA:  latihan = bebas; ujian = nama dari daftar + token, jadwal dijaga server
+⑤ NILAI:  objektif otomatis; esai = rubrik + draf nilai AI, guru memutuskan
+⑥ ANALISIS: per kuis (sudah ada) + agregat lintas kelas & semester
+⑦ TINDAK: tombol "buat remedial dari soal terlemah", rekap ke ortu/kepsek</div>
+  <div class="callout">Kunci idenya: <strong>satu kuis, satu editor, dua ketegasan</strong>. Latihan tetap semudah sekarang; ujian jadi serius dengan aset yang <em>sudah dimiliki</em> (token, receipt, mode ujian) — bukan dibangun dari nol.</div>
+</section>
+
+<section class="card">
+  <h2>3 · Tiga opsi arah</h2>
+  <table>
+    <tr><th></th><th>A · Rapikan rumah</th><th>B · Dua mode, satu editor</th><th>C · AI-first copilot</th></tr>
+    <tr><td><strong>Inti</strong></td><td>draf, bank soal, multi-guru</td><td>A + roster/jadwal menyatu dengan editor</td><td>satui kotak chat: materi → asesmen jadi</td></tr>
+    <tr><td><strong>Plus</strong></td><td>cepat, risiko kecil</td><td>jawab kecurangan tanpa menyulitkan harian; posisi jelas vs Forms & CBT lokal</td><td>diferensiasi paling tajam</td></tr>
+    <tr><td><strong>Minus</strong></td><td>ujian serius belum tertangani</td><td>usaha sedang; perlu import kelas</td><td>guru awam belum nyaman; guru kehilangan kendali</td></tr>
+    <tr><td><strong>Cocok bila</strong></td><td>fokus retensi dulu</td><td>mau tumbuh ke sekolah lain tanpa ubah produk 2×</td><td>pasarnya guru tech-enthusiast</td></tr>
+  </table>
+  <p><span class="tag">dipilih</span><strong>Opsi B</strong> — dengan isi Opsi A sebagai tahap awalnya, dan elemen Opsi C masuk pelan-pelan sebagai fitur "generate draf dari materi" di editor.</p>
+</section>
+
+<section class="card">
+  <h2>4 · Opsi bisnis</h2>
+  <table>
+    <tr><th>Paket</th><th>Harga (kira-kira 🔎)</th><th>Isi pokok</th></tr>
+    <tr><td><strong>Guru</strong> (gratis selamanya)</td><td>Rp 0</td><td>1 guru, 5 asesmen aktif, bank soal 200, analisis butir, BYOK AI — jalur adopsi</td></tr>
+    <tr><td><strong>Sekolah Aktif</strong></td><td>± Rp 300–500 rb/bln</td><td>≤ 10 guru, roster+mode ujian, kuota AI termasuk, dukungan prioritas</td></tr>
+    <tr><td><strong>Sekolah/TKA+</strong></td><td>± Rp 2–4 jt/thn</td><td>guru tak terbatas, branding sekolah, laporan semester, pelatihan guru</td></tr>
+  </table>
+  <p><strong>Keunggulan yang dijual:</strong> ke guru — "Forms+WA tapi beres sendiri, analisis butir gratis"; ke operator — bukti hasil (receipt, rekap, analisis semester) tanpa butuh lab komputer; ke komunitas TKA — TKA Studio + konteks Indonesia yang tidak dimiliki pembanding global.</p>
+  <p><strong>Biaya vs pemasukan (kasar 🔎):</strong> biaya tetap kecil (Workers ± Rp 85 rb/bln); batas sesungguhnya adalah <em>waktu pemilik</em>. Pada ± 5 sekolah berbayar: pemasukan ± Rp 18–24 jt/thn vs biaya Rp 4–6 jt — margin masih didominasi waktu, jadi fitur yang mengurangi pendampingan manual bernilai paling tinggi.</p>
+  <div class="callout warn"><strong>Jalur adopsi:</strong> buktikan retensi di sekolah sekarang (guru rutin ≥ 1 asesmen/minggu selama satu semester) → kumpulkan 2–3 studi kasus → sekolah kedua datang lewat <em>guru</em>, bukan kepala sekolah (referral) → komunitas operator TKA/madrasah → kontrak dinas/bimbel baru setelah 3–5 sekolah berbayar.</div>
+</section>
+
+<section class="card">
+  <h2>5 · Roadmap bertahap</h2>
+  <p class="muted">S = beberapa hari · M = 1–3 minggu · L = sebulan+ (satu orang, waktu sisa)</p>
+  <table>
+    <tr><th>Fase</th><th>Isi</th><th>Usaha</th></tr>
+    <tr><td><strong>0</strong> · Dasar</td><td>draf + pratinjau; checklist publikasi; multi-guru dasar (pakai skema users dari plan-google-cbt); kebijakan retensi data siswa</td><td>± 1–2 mgg (multi-guru L, dipecah)</td></tr>
+    <tr><td><strong>1</strong> · Alur buat soal</td><td>"Asesmen Baru": AI dalam produk / duplikat lama / JSON; bank soal minimal; draf nilai esai-AI dengan rubrik</td><td>± 2–3 mgg</td></tr>
+    <tr><td><strong>2</strong> · Dua mode satu editor</td><td>import roster kelas; jadwal buka–tutup dijaga server; saklar Latihan↔Ujian yang menyatukan mode ujian lama</td><td>± 3–4 mgg</td></tr>
+    <tr><td><strong>3</strong> · Analisis → tindak lanjut</td><td>agregat lintas kelas/semester; "remedial dari soal terlemah"; laporan semester PDF + billing minimal</td><td>± 3–4 mgg</td></tr>
+  </table>
+  <details>
+    <summary>Kenapa urutannya begini?</summary>
+    <p>Fase 0 dulu: draf+pratinjau membuang gesekan terbesar setiap hari, dan multi-guru adalah prasyarat semua hal "sekolah". Guru harus dulu jatuh cinta pada kecepatan membuat soal (Fase 1), baru butuh ketegasan ujian (Fase 2). Kemasan bisnis (Fase 3) terakhir, karena penjualan mengikuti produk yang terbukti membuat guru kembali.</p>
+  </details>
+  <details>
+    <summary>Apa yang sengaja ditunda?</summary>
+    <ul>
+      <li>Akun/sandi siswa penuh — roster + token cukup.</li>
+      <li>Proctoring kamera / deteksi pindah tab.</li>
+      <li>Multi-tenant penuh — baru saat ≥ 5 sekolah.</li>
+      <li>Live race ala Kahoot — bukan pasar kita.</li>
+    </ul>
+  </details>
+</section>
+
+<section class="card">
+  <h2>6 · Yang harus tetap dijaga</h2>
+  <ul>
+    <li><strong>Kompatibilitas data lama</strong> — setiap perubahan tidak boleh merusak kuis dan jawaban yang sudah ada (pelajaran repo: build lolos ≠ jalan — selalu uji render sebelum deploy).</li>
+    <li><strong>Guru tetap memegang kendali</strong> — AI membuat draf, guru yang memutuskan. Ini prinsip strategi publish internal dan fondasi kepercayaan.</li>
+    <li><strong>Keamanan yang sudah dibangun</strong> — sesi HMAC, CSRF, rate limit, scrub kunci jawaban, audit MCP. Jangan dikorbankan demi kecepatan.</li>
+    <li><strong>Data siswa</strong> — sebelum fase roster, kebijakan retensi + privasi sederhana wajib jalan dulu.</li>
+  </ul>
+</section>
+
+<footer>
+  Dokumen lengkap: README.md + docs/ di repo tqassesment-flow (riset tertulis, tidak mengubah aplikasi).<br>
+  Angka bertanda 🔎 perlu verifikasi sebelum dijadikan keputusan bisnis.
+</footer>
+
+</div>
+</body>
+</html>
